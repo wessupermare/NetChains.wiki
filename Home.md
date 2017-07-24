@@ -8,9 +8,9 @@ Either clone the whole repo for the source, or download the binary at NetChains/
 ## Language Basics
 NetChains is so-called because it is a direct, scriptable interface to the .NET framework with a chain-y method of constructing commands.
 ### Concepts
-NetChains commands are formed of _phrases_ separated by double colons (::). Commands fall under one of two types:
+NetChains commands are formed of _phrases_ separated by double colons (::). Phrases fall under one of two types:
 * A selection/shift phrase starts with a bang (!) and is the name of an object to 'select'. You can think of selecting as class as moving into its scope. For instance, to use the WriteLine method you would first need to select the Console class with `!Console`. NOTE: you **cannot** select namespaces, only classes/enums/etc.
-* An access/command allows you to use any of the members/methods in the selected class.  
+* An access/command phrase allows you to use any of the members/methods in the selected class.  
 Other notes:
 * The parent variable, denoted with a dollar sign ($), allows you to access the most recently returned value in the chain. This is useful for processing user input or passing items from an enum to methods that are expecting them.
 * Strings _do not_ require quotes (although they are allowed) unless they have spaces. In that case, either single or double quotes are acceptable. Back-ticks (\`) are allowed, but highly discouraged except as noted below. To escape quotes, encase them in the other kind (e.g. Say "Hello!" becomes `'Say "Hello!"'`).
