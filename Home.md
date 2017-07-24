@@ -1,4 +1,4 @@
-Welcome to the NetChains wiki!
+Welcome to the NetChains wiki!  
 This is designed to serve as the man-page-esque document repository to document the NetChains Language.
 
 # Getting Started
@@ -12,4 +12,4 @@ NetChains commands are formed of _phrases_ separated by double colons (::). Comm
 * A selection/shift phrase starts with a bang (!) and is the name of a class to 'select'. You can think of selecting as class as moving into its scope. For instance, to use the WriteLine method you would first need to select the Console class with `!Console`. NOTE: you **cannot** select namespaces, only classes.
 * An access/command allows you to use any of the members/methods in the selected class.
 ### Classes
-The NetChains interpreter assumes that you would like to use the System namespace, and imports it for you. Class selection commands are automatically rooted in System. For example, to use the System.Console class type `!Console` (not `!System.Console`).
+The NetChains interpreter assumes that you would like to use the System namespace, and imports it for you. Class selection commands are automatically rooted in System. For example, to use the System.Console class, type `!Console` (not `!System.Console`).
