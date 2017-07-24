@@ -24,9 +24,24 @@ As with members, methods are case-sensitive. Method calls are treated very simil
   
 ## Advanced Language Concepts
 The interpreter supports basic branching, looping, and testing through the following (non-case-sensitive) pre-execution directives:
-* $: a $ followed by the name of a variable and its value (e.g. `$test Hello!`) will associate that name with that value _anywhere_ in the code. Note that once a variable has been assigned, the $ is no longer required or even allowed as it would conflict with the parent variable (see above). There is no way to escape these variable keys, so choose names wisely. Variable names are _not_ case-sensitive. If no value is provided, the variable will be auto initialized to `TRUE`.
+* $: a $ followed by the name of a variable and its value (e.g. `$test Hello!`) will associate that name with that value _anywhere_ in the code. Note that once a variable has been assigned, the $ is no longer required or even allowed as it would conflict with the parent variable (see above). There is no way to escape these variable keys, so choose names wisely. Variable names are _not_ case-sensitive. If no value is provided, the variable will be auto initialized to `TRUE`. Variables may also be assigned to the result of a chain, in which case the chain should be quoted by back-ticks.
 * #IF: evaluates whatever follows into a Boolean true/false. This can be a variable name or just the word true/false, but _cannot_ be a math expression (i.e. `#IF TRUE` or `#IF myVar` are okay, but `#IF 1 + 1 = 2` is not supported). If an undefined variable name (or just random junk) is given, the condition auto-evaluates to `FALSE`. This allows for C/C++ style `#ifdef`-type functionality. The following block of code is strongly advised to be indented and must terminate with the command `end` on its own line (preferably also indented).
 * #NAME: must be at top of file. Labels a file with provided name for easier reference. (e.g. `#NAME "Test Script"` or `#NAME test`)
 * #LOOP: evaluates whatever follows to a number of times to repeat (otherwise throws an error). The code to be repeated is structured as with the #if block detailed above and must terminate with the same `end` command.
 * #LOAD (preferred in file)/load (preferred in console): loads a script at the provided path but does not execute it. A script name can be specified in the command after the filepath, and will override any `#NAME` directives in the file itself. If no name is specified and no `#NAME` directive is included, the name will default to the filename without the rest of the path.
 * #RUN (preferred in file)/run (preferred in console): runs an _already loaded_ script associated with the given name.
+---
+# Symbol Glossary
+## Quotes
+* Single Quote: '
+* Double Quote: "
+* Back-Tick: \`
+* Single-Double: '"
+* Back-Single-Double: `'"
+* Etc.
+## Preprocessor
+* Parent Object / Variable Declaration: $
+* Directive Header: #
+## Command Processor
+* Selection Header: !
+* Phrase Chain Operator: ::
