@@ -30,6 +30,7 @@ The interpreter supports basic branching, looping, and testing through the follo
 * #LOOP: evaluates whatever follows to a number of times to repeat (otherwise throws an error). The code to be repeated is structured as with the #if block detailed above and must terminate with the same `end` command.
 * #LOAD (preferred in file)/load (preferred in console): loads a script at the provided path but does not execute it. A script name can be specified in the command after the filepath, and will override any `#NAME` directives in the file itself. If no name is specified and no `#NAME` directive is included, the name will default to the filename without the rest of the path.
 * #RUN (preferred in file)/run (preferred in console): runs an _already loaded_ script associated with the given name.
+* #EXEC (file)/exec (console): runs the supplied command with an optional argument.
 ---
 # Symbol Glossary
 ## Quotes
