@@ -21,7 +21,7 @@ To use a member of a class/enum/etc, reference it by (case-sensitive) name. Don'
 ### Methods
 As with members, methods are case-sensitive. Method calls are treated very similarly to member access requests by the interpreter. Thus, their usage is identical. NetChains doesn't care if a method call has brackets/parentheses unless there are arguments that are being passed through (like VB.NET, e.g. `!Console::ReadLine::WriteLine($)` takes user input and echos it back).
 ### Quotes
-NetChains treats single quotes ('), double quotes ("), and back-ticks (\`) very differently. A double quote is demoted to a single quote whenever it is used (if there are spaces, commas, etc). Single quotes are deleted on use. Back-ticks are persistent. This means that a back-tick will _stay intact_ all the way through the processing of the command. Therefore, ``!Console::WriteLine(`Hello!`)`` will output `` `Hello!` ``. To output `"Hello!"`, use a single-double (i.e. `!Console::WriteLine('"Hello!"')`, using just a double quote will output `'Hello!'`).
+NetChains treats single quotes ('), double quotes ("), and back-ticks (\`) very differently. A double quote is demoted to a single quote whenever it is used (on the outside of a quoted block). Single quotes are deleted on use. Back-ticks are persistent. This means that a back-tick will _stay intact_ all the way through the processing of the command. Therefore, ``!Console::WriteLine(`Hello!`)`` will output `` `Hello!` ``. To output `"Hello!"`, use a single-double (i.e. `!Console::WriteLine('"Hello!"')`, using just a double quote will output `'Hello!'`).
   
 ## Advanced Language Concepts
 The interpreter supports basic branching, looping, and testing through the following (non-case-sensitive) pre-execution directives:
