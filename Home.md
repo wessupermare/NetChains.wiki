@@ -24,8 +24,8 @@ As with members, methods are case-sensitive. Method calls are treated very simil
 NetChains treats single quotes ('), double quotes ("), and back-ticks (\`) very differently. A double quote is demoted to a single quote whenever it is used (on the outside of a quoted block). Single quotes are deleted on use. Back-ticks are persistent. This means that a back-tick will _stay intact_ all the way through the processing of the command. Therefore, ``!Console::WriteLine(`Hello!`)`` will output `` `Hello!` ``. To output `"Hello!"`, use a single-double (i.e. `!Console::WriteLine('"Hello!"')`, using just a double quote will output `'Hello!'`).
 ### Frontend CLI
 The NetChains CLI is designed to be easy to use. As NetChains does not rely on an installer, it is recommended that you add the executable directory to your system path. The NetChains CLI currently supports two arguments.  
-To load and run a .net file, use `netchains -p <path>`.  
-To execute a single chain directly, use `netchains -e <chain>`.  
+* To load and run a .net file, use `netchains -p <path>`.  
+* To execute a single chain directly, use `netchains -e <chain>`.  
   
 ## Advanced Language Concepts
 The interpreter supports basic branching, looping, and testing through the following (non-case-sensitive) pre-execution directives:
